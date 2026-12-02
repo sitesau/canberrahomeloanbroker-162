@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1054,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-162",
+  "project": "canberra-mortgage-broker-timeline-e622a43bf2f1ccefed38f9635b4b9",
+  "parent_t1_ref": "canberrahomeloanbroker-012",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "canberra mortgage broker timeline",
+  "intended_url": "https://aumedia.neocities.org/canberra-mortgage-broker-timeline-e622a43bf2f1ccefed38f9635b4b9/",
+  "tier": "T2",
+  "writeback_nonce": "c46f36c1168f8468",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-012/canberra-mortgage-broker.html",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
